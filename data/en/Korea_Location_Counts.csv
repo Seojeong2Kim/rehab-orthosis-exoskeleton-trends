@@ -1,0 +1,26 @@
+﻿Count Basis,Province/District,Dong/Myeon,Companies
+Seoul by district and dong,Gangseo-gu,Deungchon-dong,1
+Seoul by district and dong,Gwangjin-gu,Guui-dong,1
+Seoul by district and dong,Guro-gu,Guro-dong,1
+Seoul by district and dong,Seongdong-gu,Seongsu-dong 1-ga,1
+Seoul by district and dong,Songpa-gu,Jangji-dong,1
+Seoul by district and dong,Yeongdeungpo-gu,Mullae-dong 3-ga,1
+Seoul by district and dong,Yongsan-gu,Hangangno 1-ga,1
+Seoul by district,Gangseo-gu,,1
+Seoul by district,Gwangjin-gu,,1
+Seoul by district,Guro-gu,,1
+Seoul by district,Seongdong-gu,,1
+Seoul by district,Songpa-gu,,1
+Seoul by district,Yeongdeungpo-gu,,1
+Seoul by district,Yongsan-gu,,1
+Outside Seoul by region,Gyeonggi-do,Ansan-si Sangnok-gu,1
+Outside Seoul by region,Gyeonggi-do,Uiwang-si,1
+Outside Seoul by region,Gyeongsangbuk-do,Gumi-si,1
+Outside Seoul by region,Busan,Saha-gu,1
+Outside Seoul by region,Chungcheongnam-do,Cheonan-si Dongnam-gu,1
+By province/city (incl. Seoul),Gyeonggi-do,,2
+By province/city (incl. Seoul),Gyeongsangbuk-do,,1
+By province/city (incl. Seoul),Busan,,1
+By province/city (incl. Seoul),Seoul,,7
+By province/city (incl. Seoul),Chungcheongnam-do,,1
+By province/city (incl. Seoul),Not confirmed,,1

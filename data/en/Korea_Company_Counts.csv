@@ -1,0 +1,31 @@
+﻿Count Basis,Item,Companies
+Region Group,Seoul,7
+Region Group,Other regions,3
+Region Group,Not confirmed,2
+Region Group,Gyeonggi,1
+Region,Not confirmed,2
+Region,Seoul Gwangjin-gu,1
+Region,Seoul Yeongdeungpo-gu,1
+Region,Seoul Songpa-gu,1
+Region,Seoul Guro-gu,1
+Region,Gyeongbuk Gumi-si,1
+Region,Gyeonggi Ansan-si,1
+Region,Chungnam Cheonan-si (head office),1
+Region,Seoul Yongsan-gu,1
+Region,Seoul Seongdong-gu,1
+Region,Seoul Gangseo-gu,1
+Region,Busan Saha-gu,1
+Category,Braces (orthoses),2
+Category,Rehab exoskeleton & gait assist robot,1
+Category,Gait rehab robot,1
+Category,Gait rehab robot & surgical robot,1
+Category,Rehab exoskeleton,1
+Category,Upper limb rehab robot,1
+Category,Rehab robot & wearable robot,1
+Category,Gait assist wearable robot,1
+Category,Walking assist wearable robot,1
+Category,Medical gait rehab exoskeleton,1
+Category,Prosthesis & orthosis fabrication,1
+Category,Prostheses & orthoses,1
+Powered,Powered,9
+Powered,Passive,4

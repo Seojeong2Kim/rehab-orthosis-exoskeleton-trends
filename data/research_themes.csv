@@ -1,0 +1,41 @@
+﻿query_ko,openalex_query,rank,topic_en,count,query_total_2015_2025,share_pct,topic_url,source,note
+발목 외골격,"""ankle exoskeleton""",1,Prosthetics and Rehabilitation Robotics,495,502,98.6,https://openalex.org/T11023,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+발목 외골격,"""ankle exoskeleton""",2,Muscle activation and electromyography studies,359,502,71.5,https://openalex.org/T10784,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+발목 외골격,"""ankle exoskeleton""",3,Stroke Rehabilitation and Recovery,116,502,23.1,https://openalex.org/T10510,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+발목 외골격,"""ankle exoskeleton""",4,Lower Extremity Biomechanics and Pathologies,111,502,22.1,https://openalex.org/T11018,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+발목 외골격,"""ankle exoskeleton""",5,Soft Robotics and Applications,94,502,18.7,https://openalex.org/T10868,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+발목 외골격,"""ankle exoskeleton""",6,"Balance, Gait, and Falls Prevention",82,502,16.3,https://openalex.org/T10114,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+발목 외골격,"""ankle exoskeleton""",7,Robotic Locomotion and Control,56,502,11.2,https://openalex.org/T10879,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+발목 외골격,"""ankle exoskeleton""",8,Cerebral Palsy and Movement Disorders,31,502,6.2,https://openalex.org/T11097,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+무릎 외골격,"""knee exoskeleton""",1,Prosthetics and Rehabilitation Robotics,498,499,99.8,https://openalex.org/T11023,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+무릎 외골격,"""knee exoskeleton""",2,Muscle activation and electromyography studies,330,499,66.1,https://openalex.org/T10784,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+무릎 외골격,"""knee exoskeleton""",3,Soft Robotics and Applications,179,499,35.9,https://openalex.org/T10868,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+무릎 외골격,"""knee exoskeleton""",4,Stroke Rehabilitation and Recovery,95,499,19.0,https://openalex.org/T10510,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+무릎 외골격,"""knee exoskeleton""",5,Lower Extremity Biomechanics and Pathologies,53,499,10.6,https://openalex.org/T11018,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+무릎 외골격,"""knee exoskeleton""",6,Adaptive Control of Nonlinear Systems,43,499,8.6,https://openalex.org/T10040,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+무릎 외골격,"""knee exoskeleton""",7,Robotic Mechanisms and Dynamics,39,499,7.8,https://openalex.org/T10571,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+무릎 외골격,"""knee exoskeleton""",8,Robotic Locomotion and Control,36,499,7.2,https://openalex.org/T10879,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+손 외골격 + 뇌졸중,hand exoskeleton stroke,1,Stroke Rehabilitation and Recovery,613,678,90.4,https://openalex.org/T10510,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+손 외골격 + 뇌졸중,hand exoskeleton stroke,2,Prosthetics and Rehabilitation Robotics,571,678,84.2,https://openalex.org/T11023,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+손 외골격 + 뇌졸중,hand exoskeleton stroke,3,EEG and Brain-Computer Interfaces,146,678,21.5,https://openalex.org/T10429,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+손 외골격 + 뇌졸중,hand exoskeleton stroke,4,Soft Robotics and Applications,133,678,19.6,https://openalex.org/T10868,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+손 외골격 + 뇌졸중,hand exoskeleton stroke,5,Muscle activation and electromyography studies,121,678,17.8,https://openalex.org/T10784,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+손 외골격 + 뇌졸중,hand exoskeleton stroke,6,Motor Control and Adaptation,65,678,9.6,https://openalex.org/T10982,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+손 외골격 + 뇌졸중,hand exoskeleton stroke,7,Transcranial Magnetic Stimulation Studies,57,678,8.4,https://openalex.org/T10614,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+손 외골격 + 뇌졸중,hand exoskeleton stroke,8,Assistive Technology in Communication and Mobility,38,678,5.6,https://openalex.org/T12207,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+하지 외골격 재활,"""lower limb exoskeleton"" rehabilitation",1,Prosthetics and Rehabilitation Robotics,931,952,97.8,https://openalex.org/T11023,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+하지 외골격 재활,"""lower limb exoskeleton"" rehabilitation",2,Muscle activation and electromyography studies,524,952,55.0,https://openalex.org/T10784,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+하지 외골격 재활,"""lower limb exoskeleton"" rehabilitation",3,Stroke Rehabilitation and Recovery,463,952,48.6,https://openalex.org/T10510,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+하지 외골격 재활,"""lower limb exoskeleton"" rehabilitation",4,Robotic Locomotion and Control,114,952,12.0,https://openalex.org/T10879,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+하지 외골격 재활,"""lower limb exoskeleton"" rehabilitation",5,Adaptive Control of Nonlinear Systems,101,952,10.6,https://openalex.org/T10040,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+하지 외골격 재활,"""lower limb exoskeleton"" rehabilitation",6,Soft Robotics and Applications,99,952,10.4,https://openalex.org/T10868,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+하지 외골격 재활,"""lower limb exoskeleton"" rehabilitation",7,Spinal Cord Injury Research,77,952,8.1,https://openalex.org/T10925,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+하지 외골격 재활,"""lower limb exoskeleton"" rehabilitation",8,EEG and Brain-Computer Interfaces,75,952,7.9,https://openalex.org/T10429,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+족관절 보조기(AFO),"""ankle foot orthosis""",1,Prosthetics and Rehabilitation Robotics,1301,1627,80.0,https://openalex.org/T11023,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+족관절 보조기(AFO),"""ankle foot orthosis""",2,Lower Extremity Biomechanics and Pathologies,574,1627,35.3,https://openalex.org/T11018,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+족관절 보조기(AFO),"""ankle foot orthosis""",3,Stroke Rehabilitation and Recovery,459,1627,28.2,https://openalex.org/T10510,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+족관절 보조기(AFO),"""ankle foot orthosis""",4,Foot and Ankle Surgery,346,1627,21.3,https://openalex.org/T10455,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+족관절 보조기(AFO),"""ankle foot orthosis""",5,Cerebral Palsy and Movement Disorders,217,1627,13.3,https://openalex.org/T11097,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+족관절 보조기(AFO),"""ankle foot orthosis""",6,"Balance, Gait, and Falls Prevention",212,1627,13.0,https://openalex.org/T10114,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+족관절 보조기(AFO),"""ankle foot orthosis""",7,Assistive Technology in Communication and Mobility,194,1627,11.9,https://openalex.org/T12207,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
+족관절 보조기(AFO),"""ankle foot orthosis""",8,Muscle activation and electromyography studies,190,1627,11.7,https://openalex.org/T10784,OpenAlex,논문 하나에 주제 여러 개가 붙을 수 있어 비중 합은 100%가 아님. 2015~2025년
